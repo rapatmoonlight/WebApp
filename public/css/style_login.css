@@ -1,0 +1,13 @@
+#logo{
+    align-items: center;
+    justify-self: center;
+    width: 22%;
+}
+.ms-4{
+    font-family: "Figtree", sans-serif;
+    background-color: #3777E4;
+    border-radius: 20px;
+}
+.bg-gray-100{
+    background-color: #3777E4;
+}

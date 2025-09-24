@@ -1,0 +1,223 @@
+body{
+    background-color: #3777E4;
+    font-family: "Figtree", sans-serif;
+    overflow: hidden;
+}
+.header{
+    display: flex;
+    align-items: center;
+
+}
+.header p{
+    margin: 2%;
+    font-size: 22px;
+    text-align: center;
+    font-weight: 800;
+    color: #3777E4;
+    background-color: white;
+    padding: 15px 10px;
+    width: 8%;
+    margin-right: 82%;
+    
+}
+.header a img{
+    width: 40px;
+    padding: 20%;
+    border-radius: 100%;
+}
+.header a img:hover{
+    background-color: rgba(0, 0, 0, 0.176);
+}
+.topic h1{
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 200px;
+    text-align: center;
+    color: white;
+}
+.topic #img1{
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 35%;
+    z-index: 99;
+}
+.topic #img2{
+    width: 21%;
+    position: absolute;
+    top: 60%;
+    left: 25%;
+}
+.topic #img3{
+    width: 21%;
+    position: absolute;
+    top: 45%;
+    left: 60%;
+}
+.topic #img4{
+    width: 35%;
+    position: absolute;
+    top: 45%;
+    left: 2%;
+}
+.topic #img5{
+    width: 35%;
+    position: absolute;
+    top: 55%;
+    left: 75%;
+}
+#ac{
+    width: 22%;
+    margin-top: 5%;
+}
+.button .login,.button .register{
+    font-family: "Figtree", sans-serif;
+    color: #3777E4;
+    background-color: white;
+    text-align: center;
+    padding: 10px 35px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    border: none;
+    position: absolute;
+    top: 90%;
+    left: 77%;
+    transition: all 0.5s ease;
+}
+.button .register{
+    color: #ffffff;
+    background-color: #3777E4;
+    border: 3px solid white;
+    padding: 7px 32px;
+    position: absolute;
+    top: 90%;
+    left: 85%;
+    transition: all 0.5s ease;
+}
+.login:hover{
+    background-color: rgba(255, 255, 255, 0.524);
+}
+.register:hover{
+    background-color: #ffffff48;
+}
+.leader{
+    background-color: #DAE7FF;
+    overflow: scroll;
+    overflow-x: hidden;
+}
+.leader .header p{
+    color: #3777E4;
+    background-color: #ffffff;
+}
+.leader .content{
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 2% 5%;
+    margin: 3% 4%;
+    box-shadow: 2px 2px 4px rgba(75, 75, 75, 0.411)
+}
+.create_project{
+    color: #3777E4;
+    font-size: 280%;
+    font-weight: 900;
+    margin: 4%
+}
+.content .project{
+    position: relative;
+    white-space: nowrap;
+    background-color: #3777E4;
+    border-radius: 20px;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 2% 5%;
+    margin-bottom: 3%;
+    clear: both;
+    cursor: pointer;
+}
+.project:hover{
+    box-shadow: 2px 2px 4px rgba(75, 75, 75, 0.411);
+}
+.project span{
+    color: #ffffffce;
+    font-size: 14px;
+    float: right;
+    margin-right: 10%;
+    font-weight: 400;
+}
+.btn{
+    display: inline-block;
+    float: right;
+    margin: 2% 0%;
+    text-decoration: none;
+    padding: 0.5% 2%;
+    color: #3777E4;
+    border: #3777E4 2px solid;
+    border-radius: 100px;
+    transition: all 1s ease;
+}
+.btn:hover{
+    background-color: #3777E4d3;
+    color: #ffffff;
+}
+.project-empty{
+    margin: 15%;
+    color: #3777E4e5;
+    font-weight: 500;
+    text-align: center;
+}
+.project-empty img{
+    align-items: center;
+    width: 4.5%;
+    opacity: 0.75;
+}
+.setting{
+    position: absolute;
+    top: 25%;
+    left: 95%;
+    padding: 0.75%;
+    border-radius: 200px;
+}
+.menu:hover .option {
+    display: block;
+}
+.option{
+    display: none;
+    position: absolute;
+    top: 40%;
+    left: 95%;
+    background-color: #ffffff;
+    border-radius: 5px;
+    box-shadow: 2px 2px 4px rgba(75, 75, 75, 0.411);
+    z-index: 100;
+    transition: all 1s ease;
+    width: 8%;
+}
+.option a{
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 200%;
+    color: #3777E4;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 10% 20%;
+}
+.option a:hover{
+    background-color: #eeeeee;
+}
+.up .role{
+    display: inline-block;
+    float: left;
+    margin-right: 2%;
+}
+.here{
+    background-color: #3777E4;
+    color: #ffffff;
+}
+.up a{
+    margin-bottom: 5%;
+}
